@@ -7,7 +7,7 @@ function createServer() {
             "Content-Type": "text/plain"
         });
 
-        res.end("Hello! My Node.js application is running.");
+        res.end("Hello!Node.js application is running.");
     });
 }
 
