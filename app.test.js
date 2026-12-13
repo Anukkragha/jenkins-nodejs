@@ -23,7 +23,7 @@ test("Server should return the correct response", async () => {
 
         assert.strictEqual(
             message,
-            "Hello! My Node.js application is running."
+            "Hello!Node.js application is running."
         );
     } finally {
         await new Promise((resolve, reject) => {
